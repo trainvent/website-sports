@@ -1,0 +1,4 @@
+.hero { max-width: 49rem; padding-top: clamp(1rem, 4vw, 3rem); }
+.hero h1 { font-size: clamp(2.5rem, 6vw, 4rem); letter-spacing: -0.04em; }
+.hero p { max-width: 39rem; }
+.details { max-width: var(--max); }

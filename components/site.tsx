@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { Showcase } from "./showcase";
+import homeStyles from "./home.module.css";
 import type { ReactNode } from "react";
 import { CONTENT, LINKS, PATHS, POLICY_DATE, type Lang } from "@/lib/content";
 
@@ -34,8 +36,8 @@ export function Shell({ lang, other, wide = false, children }: { lang: Lang; oth
 export function HomePage({ lang }: { lang: Lang }) {
   const text = CONTENT[lang].home;
   return (
-    <Shell lang={lang} other={PATHS[lang === "en" ? "de" : "en"].home}>
-      <section className="hero">
+    <Shell lang={lang} other={PATHS[lang === "en" ? "de" : "en"].home} wide>
+      <section className={homeStyles.hero}>
         <h1>{text.title}</h1>
         <p className="lead">{text.lead}</p>
         <div className="actions">
@@ -43,11 +45,12 @@ export function HomePage({ lang }: { lang: Lang }) {
           <Link className="button" href={PATHS[lang].docs}>{text.secondary}</Link>
         </div>
       </section>
-      <section>
+      <Showcase lang={lang} />
+      <section className={homeStyles.details}>
         <h2>{text.featuresHeading}</h2>
         <ul className="features">{text.features.map(item => <li key={item}>{item}</li>)}</ul>
       </section>
-      <section id="google-health">
+      <section id="google-health" className={homeStyles.details}>
         <h2>{text.googleHeading}</h2>
         {text.google.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
         <p><Link href={PATHS[lang].privacy}>{text.privacyLink}</Link></p>

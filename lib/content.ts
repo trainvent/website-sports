@@ -38,6 +38,33 @@ export const CONTENT = {
       lead: "Plan your training in a spreadsheet, record workouts with your watch, and follow your progress in your Obsidian notes.",
       primary: "Get the plugin",
       secondary: "Documentation",
+      showcase: {
+        eyebrow: "YOUR TRAINING, CONNECTED",
+        title: "From your first plan to your next milestone.",
+        lead: "One workbook brings your plan, daily entries and progress together.",
+        languageNote: "Previews currently show the German interface.",
+        enlarge: "Enlarge preview",
+        chapters: [
+          {
+            title: "Make a plan. Keep it in your cloud.",
+            body: "Start with the XLSX template and fill in your goals, sessions and weekly schedule. Save the workbook in your cloud storage and connect its download link to Sports.",
+            link: "Set up your workbook",
+            captions: ["Build your weekly training plan in a spreadsheet.", "Keep sessions and results together in the workbook."],
+          },
+          {
+            title: "Finish training. Fill in your day.",
+            body: "Open the same workbook in Calcrow on your phone. Record your sets, time and notes in a form, then save your daily entries back to the file.",
+            link: "Record a session",
+            captions: ["Enter your session in Calcrow.", "Browse your daily entries in the sheet view."],
+          },
+          {
+            title: "See the bigger picture in Obsidian.",
+            body: "Sync Sports to bring your workbook and recorded workouts into your vault. Review your goals, follow training trends and reflect on the week alongside your own notes.",
+            link: "Explore Sports in Obsidian",
+            captions: ["Your plan and goals, inside your vault.", "Training trends at a glance."],
+          },
+        ],
+      },
       featuresHeading: "What it does",
       features: [
         "Training plans from your XLSX or ODS workbook or a calendar subscription",
@@ -111,6 +138,33 @@ export const CONTENT = {
       lead: "Plane dein Training in einer Tabelle, zeichne Trainings mit deiner Uhr auf und verfolge deinen Fortschritt in deinen Obsidian-Notizen.",
       primary: "Plugin holen",
       secondary: "Dokumentation",
+      showcase: {
+        eyebrow: "DEIN TRAINING, VERBUNDEN",
+        title: "Vom ersten Plan zum nächsten Meilenstein.",
+        lead: "Eine Arbeitsmappe verbindet deinen Plan, tägliche Einträge und Fortschritte.",
+        languageNote: "Die Vorschauen zeigen die deutsche Oberfläche.",
+        enlarge: "Vorschau vergrößern",
+        chapters: [
+          {
+            title: "Plane dein Training. Speichere es in deiner Cloud.",
+            body: "Starte mit der XLSX-Vorlage und trage Ziele, Einheiten und deinen Wochenplan ein. Speichere die Arbeitsmappe in deiner Cloud und verbinde ihren Download-Link mit Sports.",
+            link: "Arbeitsmappe einrichten",
+            captions: ["Deinen Wochenplan in der Tabelle erstellen.", "Einheiten und Ergebnisse in einer Arbeitsmappe behalten."],
+          },
+          {
+            title: "Training fertig? Trag deinen Tag ein.",
+            body: "Öffne dieselbe Arbeitsmappe in Calcrow auf deinem Handy. Halte Sätze, Zeiten und Notizen in einem Formular fest und speichere deine täglichen Einträge zurück in die Datei.",
+            link: "Eine Einheit erfassen",
+            captions: ["Deine Einheit in Calcrow eintragen.", "Tägliche Einträge in der Tabellenansicht durchsehen."],
+          },
+          {
+            title: "Behalte in Obsidian den Überblick.",
+            body: "Synchronisiere Sports, um deine Arbeitsmappe und aufgezeichneten Trainings in deinen Vault zu holen. Verfolge Ziele und Trainingstrends und reflektiere deine Woche neben deinen eigenen Notizen.",
+            link: "Sports in Obsidian entdecken",
+            captions: ["Dein Plan und deine Ziele im Vault.", "Trainingstrends auf einen Blick."],
+          },
+        ],
+      },
       featuresHeading: "Was es kann",
       features: [
         "Trainingspläne aus deiner XLSX- oder ODS-Arbeitsmappe oder einem Kalender-Abo",
