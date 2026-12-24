@@ -1,0 +1,18 @@
+.flow { display:flex; flex-wrap:wrap; gap:.4rem; list-style:none; padding:0; font-size:.94rem; font-weight:600 }
+.flow li:not(:last-child)::after { content:" →"; color:var(--muted) }
+.example { background:color-mix(in srgb,var(--text) 6%,var(--surface)); margin:1.6rem 0; padding:1.2rem; border-radius:var(--radius) }
+.example figcaption { font-weight:650 }
+.phases { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:1rem }
+.phases section { display:grid; grid-template-rows:subgrid; grid-row:span 5; gap:.4rem; font-size:.92rem; overflow-wrap:anywhere; border-top:2px solid var(--accent); padding-top:.6rem }
+.phases strong { color:var(--accent); font-size:1.1em }
+.phases b { font-weight:550; margin-top:.4rem }
+.phases small { color:var(--muted) }
+.chart { display:flex; align-items:flex-end; gap:.25rem; height:5rem; margin-top:.7rem; border-bottom:1px solid var(--muted) }
+.chart span { flex:1; text-align:center; line-height:1; background:var(--accent); border-radius:3px 3px 0 0; display:flex; justify-content:center; align-items:flex-start; font-variant-numeric:tabular-nums; color:var(--accent-text); min-height:1.15rem; padding-top:.1rem }
+.example p { margin:1.1rem 0 0; font-size:.9rem }
+@media(max-width:34rem) {
+ .example { padding:.65rem }
+ .phases { gap:.45rem }
+ .phases section { font-size:.8rem; hyphens:auto }
+ .chart { gap:2px }
+}

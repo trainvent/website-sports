@@ -8,6 +8,7 @@ import { LINKS, PATHS, type Lang } from "@/lib/content";
 export const GUIDES = [
   { slug: "using-sports", files: { en: "Using-Sports.md", de: "Sports-verwenden.md" } },
   { slug: "workbook", files: { en: "Workbook.md", de: "Arbeitsmappe.md" } },
+  { slug: "training-plan", files: { en: "Create-training-plan.md", de: "Trainingsplan-erstellen.md" } },
   { slug: "tracking", files: { en: "Tracking.md", de: "Erfassung.md" } },
   { slug: "troubleshooting", files: { en: "Troubleshooting.md", de: "Fehlerbehebung.md" } },
 ] as const;

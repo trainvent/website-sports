@@ -1,6 +1,9 @@
 # sports.trainvent.com
 
 Homepage, docs and privacy policy for the Sports Obsidian plugin, in English (`/`) and German (`/de/`).
+
+The bilingual training plan guide and its diagrams were created with AI assistance from OpenAI.
+
 Google's OAuth verification for the Google Health connection links to both pages.
 
 ```bash

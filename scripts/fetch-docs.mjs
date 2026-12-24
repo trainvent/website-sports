@@ -6,8 +6,8 @@ import { join } from 'node:path';
 
 const RELEASES = 'https://raw.githubusercontent.com/trainvent/obsidian-sports-plugin-releases/main';
 const GUIDES = {
- en: { 'using-sports': 'Using-Sports.md', workbook: 'Workbook.md', tracking: 'Tracking.md', troubleshooting: 'Troubleshooting.md' },
- de: { 'using-sports': 'Sports-verwenden.md', workbook: 'Arbeitsmappe.md', tracking: 'Erfassung.md', troubleshooting: 'Fehlerbehebung.md' },
+ en: { 'using-sports': 'Using-Sports.md', workbook: 'Workbook.md', 'training-plan': 'Create-training-plan.md', tracking: 'Tracking.md', troubleshooting: 'Troubleshooting.md' },
+ de: { 'using-sports': 'Sports-verwenden.md', workbook: 'Arbeitsmappe.md', 'training-plan': 'Trainingsplan-erstellen.md', tracking: 'Erfassung.md', troubleshooting: 'Fehlerbehebung.md' },
 };
 const local = process.env.SPORTS_DOCS_DIR;
 

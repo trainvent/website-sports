@@ -1,3 +1,4 @@
+import { PlanOverview } from "./plan-overview";
 import Link from "next/link";
 import { Shell } from "@/components/site";
 import { CONTENT, PATHS, type Lang } from "@/lib/content";
@@ -59,12 +60,19 @@ export function DocsIndex({ lang }: { lang: Lang }) {
 
 export function DocPage({ lang, slug }: { lang: Lang; slug: GuideSlug }) {
   const doc = readDoc(lang, slug);
+  const split = slug === "training-plan" ? doc.html.indexOf("<h2 ") : -1;
   return (
     <Shell lang={lang} other={`${PATHS[other(lang)].docs}${slug}/`} wide>
       <div className="docs">
         <DocsNav lang={lang} current={slug} />
         {/* The guides are this project's own Markdown, rendered at build time. */}
-        <article className="doc" dangerouslySetInnerHTML={{ __html: doc.html }} />
+        <article className="doc">
+          {split > 0 && <>
+            <div dangerouslySetInnerHTML={{ __html: doc.html.slice(0, split) }} />
+            <PlanOverview lang={lang} headings={doc.headings} />
+          </>}
+          <div dangerouslySetInnerHTML={{ __html: doc.html.slice(Math.max(split, 0)) }} />
+        </article>
       </div>
     </Shell>
   );
