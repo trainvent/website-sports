@@ -8,22 +8,31 @@ const labels = {
     title: "Beispiel · 12 Wochen mit zwei Übungsgruppen",
     phases: ["Basis", "Aufbau", "Zielphase"], weeks: "Woche",
     pull: ["Klimmzug", "Hoher Klimmzug", "Unterstützter Muscle-up"],
-    dips: ["Barrendip", "Dip an der geraden Stange", "Dip an der geraden Stange"],
-    tip: "Die Dips haben zwei Stufen. In der Zielphase bleibt deshalb der Dip an der geraden Stange erhalten.",
-    axis: "Wiederholungen je Satz", sets: "3 Sätze",
+    dip: "Barrendip", load: ["ohne Zusatzgewicht", "+5 kg"],
+    tip: "Jeder Balken steht für eine Woche. Ab Woche 9 kommen beim Barrendip 5 kg dazu. Deshalb beginnt die letzte Phase wieder mit 6 Wiederholungen.",
+    axis: "Wiederholungen je Satz", sets: "Sätze",
   },
   en: {
     steps: ["Strategy", "Library", "Targets", "Daily", "Obsidian"],
     title: "Example · 12 weeks with two exercise groups",
     phases: ["Base", "Build", "Target"], weeks: "Weeks",
     pull: ["Pull-up", "High pull-up", "Assisted muscle-up"],
-    dips: ["Parallel-bar dip", "Straight-bar dip", "Straight-bar dip"],
-    tip: "Dips have two stages. The straight-bar dip carries over to the target phase.",
-    axis: "Reps per set", sets: "3 sets",
+    dip: "Parallel-bar dip", load: ["bodyweight", "+11 lb"],
+    tip: "Each bar represents one week. In week 9 you add 11 lb to dips, so the final phase starts back at 6 reps.",
+    axis: "Reps per set", sets: "sets",
   },
 };
-const reps = [[5, 6, 7, 8], [2, 3, 3, 4], [1, 1, 2, 2]];
-const maxReps = Math.max(...reps.flat());
+const pull = [[5, 6, 6, 7], [2, 3, 3, 4], [1, 2, 2, 3]];
+const dips = [[6, 7, 7, 8], [8, 9, 9, 10], [6, 7, 9, 10]];
+const pullSets = [5, 4, 4];
+const dipSets = 3;
+const maxReps = Math.max(...pull.flat(), ...dips.flat());
+
+function WeeklyReps({values, label}: {values: number[]; label: string}) {
+  return <div className={styles.chart} aria-label={label} role="group">
+    {values.map((n,j) => <span key={j} style={{height: (100*n/maxReps)+"%"}}>{n}</span>)}
+  </div>;
+}
 
 export function PlanOverview({lang, headings}: {lang: Lang; headings: DocHeading[]}) {
   const ui = labels[lang];
@@ -33,16 +42,17 @@ export function PlanOverview({lang, headings}: {lang: Lang; headings: DocHeading
     </ol>
     <figure className={styles.example}>
       <figcaption>{ui.title}</figcaption>
-      <small>{ui.sets} · {ui.axis}</small>
+      <small>{ui.axis}</small>
       <div className={styles.phases}>
         {ui.phases.map((phase,i) => <section key={phase}>
           <strong>{phase}</strong>
           <small>{ui.weeks} {i*4+1}–{i*4+4}</small>
           <b>{ui.pull[i]}</b>
-          <div className={styles.chart} aria-label={ui.axis} role="group">
-            {reps[i].map((n,j) => <span key={j} style={{height: (100*n/maxReps)+"%"}}>{n}</span>)}
-          </div>
-          <b>{ui.dips[i]}</b>
+          <small>{pullSets[i]} {ui.sets}</small>
+          <WeeklyReps values={pull[i]} label={ui.pull[i]} />
+          <b>{ui.dip}</b>
+          <small>{dipSets} {ui.sets} · {ui.load[i === 2 ? 1 : 0]}</small>
+          <WeeklyReps values={dips[i]} label={ui.dip} />
         </section>)}
       </div>
       <p>{ui.tip}</p>
