@@ -8,8 +8,8 @@ const labels = {
     title: "Beispiel · 12 Wochen mit zwei Übungsgruppen",
     phases: ["Basis", "Aufbau", "Zielphase"], weeks: "Woche",
     pull: ["Klimmzug", "Hoher Klimmzug", "Unterstützter Muscle-up"],
-    dip: "Barrendip", load: ["ohne Zusatzgewicht", "+5 kg"],
-    tip: "Jeder Balken steht für eine Woche. Ab Woche 9 kommen beim Barrendip 5 kg dazu. Deshalb beginnt die letzte Phase wieder mit 6 Wiederholungen.",
+    dip: "Barrendip", load: ["ohne Zusatzgewicht", "+6 kg"],
+    tip: "Jeder Balken steht für eine Woche. Ab Woche 9 trägst du beim Barrendip eine Gewichtsweste mit 6 kg. Deshalb beginnt die letzte Phase wieder mit 6 Wiederholungen.",
     axis: "Wiederholungen je Satz", sets: "Sätze",
   },
   en: {
@@ -17,8 +17,8 @@ const labels = {
     title: "Example · 12 weeks with two exercise groups",
     phases: ["Base", "Build", "Target"], weeks: "Weeks",
     pull: ["Pull-up", "High pull-up", "Assisted muscle-up"],
-    dip: "Parallel-bar dip", load: ["bodyweight", "+11 lb"],
-    tip: "Each bar represents one week. In week 9 you add 11 lb to dips, so the final phase starts back at 6 reps.",
+    dip: "Parallel-bar dip", load: ["bodyweight", "+13.23 lb"],
+    tip: "Each bar represents one week. In week 9 you add a 13.23 lb weighted vest for dips, so the final phase starts back at 6 reps.",
     axis: "Reps per set", sets: "sets",
   },
 };
