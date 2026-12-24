@@ -6,7 +6,7 @@ const labels = {
   de: {
     steps: ["Strategie", "Bibliothek", "Vorgaben", "Tagebuch", "Obsidian"],
     title: "Beispiel · 12 Wochen mit zwei Übungsgruppen",
-    phases: ["Basis", "Aufbau", "Zielphase"], weeks: "Woche",
+    phases: ["Basis", "Aufbau", "Zielnah"], weeks: "Woche",
     pull: ["Klimmzug", "Hoher Klimmzug", "Unterstützter Muscle-up"],
     dip: "Barrendip", load: ["ohne Zusatzgewicht", "+6 kg"],
     tip: "Jeder Balken steht für eine Woche. Ab Woche 9 trägst du beim Barrendip eine Gewichtsweste mit 6 kg. Deshalb beginnt die letzte Phase wieder mit 6 Wiederholungen.",
