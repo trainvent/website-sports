@@ -47,7 +47,7 @@ export const CONTENT = {
         chapters: [
           {
             title: "Make a plan. Keep it in your cloud.",
-            body: "Start with the XLSX template and fill in your goals, sessions and weekly schedule. Save the workbook in your cloud storage and connect its download link to Sports.",
+            body: "Create a plan in the Sports Catalog or fill in the XLSX or ODS template yourself. Save the workbook in your cloud storage and connect its download link to Sports.",
             link: "Set up your workbook",
             captions: ["Build your weekly training plan in a spreadsheet.", "Keep sessions and results together in the workbook."],
           },
@@ -147,7 +147,7 @@ export const CONTENT = {
         chapters: [
           {
             title: "Plane dein Training. Speichere es in deiner Cloud.",
-            body: "Starte mit der XLSX-Vorlage und trage Ziele, Einheiten und deinen Wochenplan ein. Speichere die Arbeitsmappe in deiner Cloud und verbinde ihren Download-Link mit Sports.",
+            body: "Erstelle deinen Plan im Sportkatalog oder fülle die XLSX- oder ODS-Vorlage selbst aus. Speichere die Arbeitsmappe in deiner Cloud und verbinde ihren Download-Link mit Sports.",
             link: "Arbeitsmappe einrichten",
             captions: ["Deinen Wochenplan in der Tabelle erstellen.", "Einheiten und Ergebnisse in einer Arbeitsmappe behalten."],
           },
